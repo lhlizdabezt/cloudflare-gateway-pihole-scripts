@@ -1,44 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Cloudflare Gateway and Pi-hole Scripts animated portfolio visual</title>
-  <desc id="desc">Animated SVG visual summarizing cloudflare-gateway-pihole-scripts for GitHub portfolio review.</desc>
-  <style>
-    .bg { fill: #0f172a; }
-    .panel { fill: #111827; stroke: #38bdf8; stroke-width: 2; }
-    .panel2 { fill: #172554; stroke: #f59e0b; stroke-width: 2; }
-    .title { font: 800 38px Segoe UI, Arial, sans-serif; fill: #f8fafc; }
-    .subtitle { font: 600 22px Segoe UI, Arial, sans-serif; fill: #bae6fd; }
-    .body { font: 500 18px Segoe UI, Arial, sans-serif; fill: #dbeafe; }
-    .small { font: 700 16px Segoe UI, Arial, sans-serif; fill: #0f172a; }
-    .chip { fill: #f8fafc; }
-    .node { fill: #22d3ee; }
-    .node2 { fill: #f59e0b; }
-    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; }
-    @keyframes pulse { 0%, 100% { opacity: .55; transform: scale(.96); } 50% { opacity: 1; transform: scale(1.04); } }
-  </style>
-  <rect class="bg" width="1200" height="360" rx="28" />
-  <circle cx="1040" cy="72" r="42" fill="#1e293b" />
-  <circle class="pulse" cx="1040" cy="72" r="24" fill="#38bdf8" opacity=".85" />
-  <rect x="50" y="48" width="760" height="118" rx="20" class="panel" />
-  <text x="82" y="105" class="title">Cloudflare Gateway + Pi-hole Scripts</text>
-  <text x="84" y="143" class="subtitle">Network-security scripting reference</text>
-  <rect x="850" y="48" width="300" height="118" rx="20" class="panel2" />
-  <text x="878" y="92" class="subtitle">Portfolio Signal</text>
-  <text x="878" y="127" class="body">English - visual - release</text>
-  <rect x="74" y="202" width="1086" height="78" rx="30" fill="#0b1220" stroke="#1e293b" stroke-width="2" opacity=".74" />
-  <g>
-    <circle class="node pulse" cx="140" cy="236" r="28" />
-    <circle class="node2 pulse" cx="380" cy="236" r="28" />
-    <circle class="node pulse" cx="620" cy="236" r="28" />
-    <circle class="node2 pulse" cx="860" cy="236" r="28" />
-    <circle class="node pulse" cx="1080" cy="236" r="28" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 194" width="960" height="194" role="img" aria-labelledby="title desc">
+  <title id="title">How the scripts read domain lists</title>
+  <desc id="desc">The parser skips comment lines, normalizes domain names, and checks their format.</desc>
+  <rect width="960" height="194" rx="14" fill="#122c37"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="26" y="42" font-weight="700" font-size="26" fill="#fff9eb">How the scripts read domain lists</text>
+    <g transform="translate(22 62)">
+      <rect width="300" height="110" rx="9" fill="#f8f4e9"/>
+      <text x="17" y="28" fill="#186750" font-size="15" font-weight="700" letter-spacing="1">INPUT</text>
+      <text x="17" y="59" fill="#122c37" font-size="22" font-weight="700">List entries</text>
+      <text x="17" y="88" fill="#314c57" font-size="18">Allowlist and blocklist</text>
+    </g>
+    <g transform="translate(330 62)">
+      <rect width="300" height="110" rx="9" fill="#f8f4e9"/>
+      <text x="17" y="28" fill="#186750" font-size="15" font-weight="700" letter-spacing="1">PARSING</text>
+      <text x="17" y="59" fill="#122c37" font-size="22" font-weight="700">Comment check</text>
+      <text x="17" y="88" fill="#314c57" font-size="18">Skip lines such as # notes</text>
+    </g>
+    <g transform="translate(638 62)">
+      <rect width="300" height="110" rx="9" fill="#f8f4e9"/>
+      <text x="17" y="28" fill="#186750" font-size="15" font-weight="700" letter-spacing="1">VALIDATION</text>
+      <text x="17" y="59" fill="#122c37" font-size="22" font-weight="700">Domain names</text>
+      <text x="17" y="88" fill="#314c57" font-size="18">Normalize and check format</text>
+    </g>
   </g>
-  <g>
-    <rect x="74" y="278" width="138" height="34" rx="17" class="chip" /><text x="143" y="301" text-anchor="middle" class="small">JavaScript</text>
-    <rect x="300" y="278" width="160" height="34" rx="17" class="chip" /><text x="380" y="301" text-anchor="middle" class="small">DNS filtering</text>
-    <rect x="532" y="278" width="176" height="34" rx="17" class="chip" /><text x="620" y="301" text-anchor="middle" class="small">Cloudflare Gateway</text>
-    <rect x="774" y="278" width="172" height="34" rx="17" class="chip" /><text x="860" y="301" text-anchor="middle" class="small">Pi-hole</text>
-    <rect x="1000" y="278" width="160" height="34" rx="17" class="chip" /><text x="1080" y="301" text-anchor="middle" class="small">privacy tooling</text>
-  </g>
-  <text x="66" y="200" class="body">Forked scripting reference for DNS filtering and privacy-protection workflows.</text>
-  <text x="66" y="330" class="body">Covers Cloudflare Gateway and Pi-hole configuration concepts.</text>
 </svg>
